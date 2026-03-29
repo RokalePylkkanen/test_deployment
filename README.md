@@ -1,13 +1,32 @@
-# Student template
+# AT00BY10 test repository
 
-## Purpose of this repository
+This repository contains unit tests, GitHub Actions CI, and Coveralls coverage reporting for the library under test.
 
-This is a project template for students participating in Software Testing course
-at LAB University of Applied Sciences.
+## Tested files
 
-The repository only contains the source code that is under testing, `package.json` skeleton
-and LICENSE file.
+- `src/castArray.js`
+- `src/defaultTo.js`
+- `src/eq.js`
+- `src/endsWith.js`
+- `src/chunk.js`
+- `src/drop.js`
 
-Source code folder contains a separate license file that must **NOT** be removed under any circumstances!
-Removing this license file directly violates terms and conditions of the software under testing.
-Individuals who remove or modify the license file will also carry the consequences.
+## Not tested
+
+Everything else under `src/`, especially files that were left outside this first-pass scope. The `.internal` directory is intentionally excluded from coverage and from direct tests.
+
+## Commands
+
+```bash
+npm install
+npm test
+npm run coverage
+```
+
+## Coveralls badge
+
+Add the badge after Coveralls has seen your repository once:
+
+```md
+[![Coverage Status](https://coveralls.io/repos/github/YOUR-USERNAME/YOUR-REPO/badge.svg?branch=main)](https://coveralls.io/github/YOUR-USERNAME/YOUR-REPO?branch=main)
+```

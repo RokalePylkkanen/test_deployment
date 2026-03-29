@@ -1,14 +1,17 @@
 {
   "name": "software-testing-assignment",
   "version": "1.0.0",
-  "description": "",
+  "description": "Unit tests and CI for AT00BY10",
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no tests are implemented yet \" && exit 1"
+    "test": "node --test",
+    "coverage": "c8 --reporter=text --reporter=lcov --reporter=html --include=src/castArray.js --include=src/defaultTo.js --include=src/eq.js --include=src/endsWith.js --include=src/chunk.js --include=src/drop.js --exclude=src/.internal/** node --test"
   },
   "author": "",
   "license": "MIT",
   "dependencies": {},
-  "devDependencies": {}
+  "devDependencies": {
+    "c8": "^10.1.3"
+  }
 }
