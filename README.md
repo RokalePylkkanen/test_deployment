@@ -25,8 +25,4 @@ npm run coverage
 
 ## Coveralls badge
 
-Add the badge after Coveralls has seen your repository once:
-
-```md
-[![Coverage Status](https://coveralls.io/repos/github/YOUR-USERNAME/YOUR-REPO/badge.svg?branch=main)](https://coveralls.io/github/YOUR-USERNAME/YOUR-REPO?branch=main)
-```
+[![Coverage Status](https://coveralls.io/repos/github/RokalePylkkanen/test_deployment/badge.svg?branch=main)](https://coveralls.io/github/RokalePylkkanen/test_deployment?branch=main)
